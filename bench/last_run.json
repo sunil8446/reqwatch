@@ -1,269 +1,259 @@
 {
   "seeded_companies": 104,
-  "run_id": "a34f41bd-720a-4df7-89e5-d6003ea6253a",
-  "db_size_bytes": 91308032,
-  "db_growth_bytes": 73728,
-  "projected_months_until_1gb": 437.75,
+  "run_id": "42e223b8-3a72-49b1-b770-54a8234cd7f3",
+  "db_size_bytes": 92438528,
+  "db_growth_bytes": 1130496,
+  "projected_months_until_1gb": 28.52,
   "companies_ok": 96,
   "companies_failed": 2,
-  "postings_new": 7,
-  "postings_changed": 2,
-  "postings_closed": 25,
-  "postings_seen": 7047,
+  "postings_new": 124,
+  "postings_changed": 108,
+  "postings_closed": 16,
+  "postings_seen": 7039,
   "filter_version": "title-filter-v1",
-  "postings_listed": 16080,
-  "postings_kept_by_filter": 7047,
-  "filter_keep_rate": 0.4382,
+  "postings_listed": 16016,
+  "postings_kept_by_filter": 7039,
+  "filter_keep_rate": 0.4395,
   "per_board": [
     {
       "company": "SpaceX",
       "ats": "greenhouse",
       "board": "spacex",
-      "listed": 3483,
-      "kept": 1682,
-      "stored": 1682,
-      "keep_rate": 0.4829,
-      "content_fetches_skipped": 0
+      "listed": 3496,
+      "kept": 1690,
+      "stored": 1690,
+      "keep_rate": 0.4834,
+      "content_fetches_skipped": 1662
     },
     {
       "company": "OpenAI",
       "ats": "ashby",
       "board": "openai",
-      "listed": 902,
-      "kept": 469,
-      "stored": 469,
-      "keep_rate": 0.52,
+      "listed": 906,
+      "kept": 483,
+      "stored": 483,
+      "keep_rate": 0.5331,
       "content_fetches_skipped": 0
     },
     {
       "company": "Databricks",
       "ats": "greenhouse",
       "board": "databricks",
-      "listed": 803,
-      "kept": 443,
-      "stored": 443,
-      "keep_rate": 0.5517,
-      "content_fetches_skipped": 441
+      "listed": 790,
+      "kept": 438,
+      "stored": 438,
+      "keep_rate": 0.5544,
+      "content_fetches_skipped": 423
     },
     {
       "company": "Stripe",
       "ats": "greenhouse",
       "board": "stripe",
-      "listed": 730,
-      "kept": 225,
-      "stored": 225,
-      "keep_rate": 0.3082,
-      "content_fetches_skipped": 225
+      "listed": 735,
+      "kept": 222,
+      "stored": 222,
+      "keep_rate": 0.302,
+      "content_fetches_skipped": 216
     },
     {
       "company": "Anthropic",
       "ats": "greenhouse",
       "board": "anthropic",
       "listed": 718,
-      "kept": 346,
-      "stored": 346,
-      "keep_rate": 0.4819,
-      "content_fetches_skipped": 344
+      "kept": 343,
+      "stored": 343,
+      "keep_rate": 0.4777,
+      "content_fetches_skipped": 336
     },
     {
       "company": "Cloudflare",
       "ats": "greenhouse",
       "board": "cloudflare",
-      "listed": 553,
-      "kept": 257,
-      "stored": 257,
-      "keep_rate": 0.4647,
-      "content_fetches_skipped": 256
+      "listed": 555,
+      "kept": 259,
+      "stored": 259,
+      "keep_rate": 0.4667,
+      "content_fetches_skipped": 249
     },
     {
       "company": "MongoDB",
       "ats": "greenhouse",
       "board": "mongodb",
-      "listed": 448,
-      "kept": 199,
-      "stored": 199,
-      "keep_rate": 0.4442,
-      "content_fetches_skipped": 198
+      "listed": 450,
+      "kept": 204,
+      "stored": 204,
+      "keep_rate": 0.4533,
+      "content_fetches_skipped": 190
     },
     {
       "company": "Snowflake",
       "ats": "ashby",
       "board": "snowflake",
-      "listed": 411,
-      "kept": 231,
-      "stored": 231,
-      "keep_rate": 0.562,
+      "listed": 403,
+      "kept": 224,
+      "stored": 224,
+      "keep_rate": 0.5558,
       "content_fetches_skipped": 0
     },
     {
       "company": "Datadog",
       "ats": "greenhouse",
       "board": "datadog",
-      "listed": 405,
+      "listed": 399,
       "kept": 68,
       "stored": 68,
-      "keep_rate": 0.1679,
-      "content_fetches_skipped": 68
-    },
-    {
-      "company": "Elastic",
-      "ats": "greenhouse",
-      "board": "elastic",
-      "listed": 341,
-      "kept": 205,
-      "stored": 205,
-      "keep_rate": 0.6012,
-      "content_fetches_skipped": 198
+      "keep_rate": 0.1704,
+      "content_fetches_skipped": 65
     },
     {
       "company": "Okta",
       "ats": "greenhouse",
       "board": "okta",
-      "listed": 340,
-      "kept": 185,
-      "stored": 185,
-      "keep_rate": 0.5441,
-      "content_fetches_skipped": 184
+      "listed": 341,
+      "kept": 186,
+      "stored": 186,
+      "keep_rate": 0.5455,
+      "content_fetches_skipped": 171
     },
     {
       "company": "Harvey",
       "ats": "ashby",
       "board": "harvey",
-      "listed": 334,
-      "kept": 86,
-      "stored": 86,
-      "keep_rate": 0.2575,
+      "listed": 339,
+      "kept": 90,
+      "stored": 90,
+      "keep_rate": 0.2655,
       "content_fetches_skipped": 0
+    },
+    {
+      "company": "Elastic",
+      "ats": "greenhouse",
+      "board": "elastic",
+      "listed": 331,
+      "kept": 201,
+      "stored": 201,
+      "keep_rate": 0.6073,
+      "content_fetches_skipped": 197
     },
     {
       "company": "Palantir",
       "ats": "lever",
       "board": "palantir",
-      "listed": 309,
-      "kept": 159,
-      "stored": 159,
-      "keep_rate": 0.5146,
+      "listed": 310,
+      "kept": 161,
+      "stored": 161,
+      "keep_rate": 0.5194,
       "content_fetches_skipped": 0
     },
     {
       "company": "Brex",
       "ats": "greenhouse",
       "board": "brex",
-      "listed": 288,
+      "listed": 280,
       "kept": 83,
       "stored": 83,
-      "keep_rate": 0.2882,
+      "keep_rate": 0.2964,
       "content_fetches_skipped": 83
-    },
-    {
-      "company": "Coinbase",
-      "ats": "greenhouse",
-      "board": "coinbase",
-      "listed": 245,
-      "kept": 119,
-      "stored": 119,
-      "keep_rate": 0.4857,
-      "content_fetches_skipped": 117
     },
     {
       "company": "Adyen",
       "ats": "greenhouse",
       "board": "adyen",
-      "listed": 238,
-      "kept": 80,
-      "stored": 80,
-      "keep_rate": 0.3361,
-      "content_fetches_skipped": 79
+      "listed": 235,
+      "kept": 77,
+      "stored": 77,
+      "keep_rate": 0.3277,
+      "content_fetches_skipped": 63
     },
     {
       "company": "GitLab",
       "ats": "greenhouse",
       "board": "gitlab",
       "listed": 230,
+      "kept": 106,
+      "stored": 106,
+      "keep_rate": 0.4609,
+      "content_fetches_skipped": 101
+    },
+    {
+      "company": "Coinbase",
+      "ats": "greenhouse",
+      "board": "coinbase",
+      "listed": 229,
       "kept": 107,
       "stored": 107,
-      "keep_rate": 0.4652,
-      "content_fetches_skipped": 105
+      "keep_rate": 0.4672,
+      "content_fetches_skipped": 77
     },
     {
       "company": "Affirm",
       "ats": "greenhouse",
       "board": "affirm",
-      "listed": 222,
-      "kept": 135,
-      "stored": 135,
-      "keep_rate": 0.6081,
-      "content_fetches_skipped": 135
+      "listed": 218,
+      "kept": 132,
+      "stored": 132,
+      "keep_rate": 0.6055,
+      "content_fetches_skipped": 129
     },
     {
       "company": "ClickHouse",
       "ats": "ashby",
       "board": "clickhouse",
-      "listed": 214,
-      "kept": 130,
-      "stored": 130,
-      "keep_rate": 0.6075,
+      "listed": 211,
+      "kept": 129,
+      "stored": 129,
+      "keep_rate": 0.6114,
       "content_fetches_skipped": 0
-    },
-    {
-      "company": "Block",
-      "ats": "greenhouse",
-      "board": "block",
-      "listed": 186,
-      "kept": 54,
-      "stored": 54,
-      "keep_rate": 0.2903,
-      "content_fetches_skipped": 54
     },
     {
       "company": "Ramp",
       "ats": "ashby",
       "board": "ramp",
-      "listed": 185,
-      "kept": 37,
-      "stored": 37,
-      "keep_rate": 0.2,
+      "listed": 187,
+      "kept": 39,
+      "stored": 39,
+      "keep_rate": 0.2086,
       "content_fetches_skipped": 0
-    },
-    {
-      "company": "Reddit",
-      "ats": "greenhouse",
-      "board": "reddit",
-      "listed": 183,
-      "kept": 94,
-      "stored": 94,
-      "keep_rate": 0.5137,
-      "content_fetches_skipped": 65
     },
     {
       "company": "Robinhood",
       "ats": "greenhouse",
       "board": "robinhood",
+      "listed": 187,
+      "kept": 70,
+      "stored": 70,
+      "keep_rate": 0.3743,
+      "content_fetches_skipped": 55
+    },
+    {
+      "company": "Block",
+      "ats": "greenhouse",
+      "board": "block",
       "listed": 181,
-      "kept": 73,
-      "stored": 73,
-      "keep_rate": 0.4033,
-      "content_fetches_skipped": 72
+      "kept": 54,
+      "stored": 54,
+      "keep_rate": 0.2983,
+      "content_fetches_skipped": 53
     },
     {
       "company": "Airbnb",
       "ats": "greenhouse",
       "board": "airbnb",
-      "listed": 178,
-      "kept": 61,
-      "stored": 61,
-      "keep_rate": 0.3427,
-      "content_fetches_skipped": 61
+      "listed": 177,
+      "kept": 58,
+      "stored": 58,
+      "keep_rate": 0.3277,
+      "content_fetches_skipped": 52
     },
     {
-      "company": "Fivetran",
+      "company": "Reddit",
       "ats": "greenhouse",
-      "board": "fivetran",
-      "listed": 176,
-      "kept": 67,
-      "stored": 67,
-      "keep_rate": 0.3807,
-      "content_fetches_skipped": 67
+      "board": "reddit",
+      "listed": 177,
+      "kept": 93,
+      "stored": 93,
+      "keep_rate": 0.5254,
+      "content_fetches_skipped": 90
     },
     {
       "company": "Notion",
@@ -276,14 +266,44 @@
       "content_fetches_skipped": 0
     },
     {
+      "company": "Fivetran",
+      "ats": "greenhouse",
+      "board": "fivetran",
+      "listed": 170,
+      "kept": 64,
+      "stored": 64,
+      "keep_rate": 0.3765,
+      "content_fetches_skipped": 64
+    },
+    {
       "company": "Scale AI",
       "ats": "greenhouse",
       "board": "scaleai",
-      "listed": 162,
-      "kept": 85,
-      "stored": 85,
-      "keep_rate": 0.5247,
-      "content_fetches_skipped": 85
+      "listed": 165,
+      "kept": 87,
+      "stored": 87,
+      "keep_rate": 0.5273,
+      "content_fetches_skipped": 83
+    },
+    {
+      "company": "Figma",
+      "ats": "greenhouse",
+      "board": "figma",
+      "listed": 151,
+      "kept": 38,
+      "stored": 38,
+      "keep_rate": 0.2517,
+      "content_fetches_skipped": 37
+    },
+    {
+      "company": "Lyft",
+      "ats": "greenhouse",
+      "board": "lyft",
+      "listed": 148,
+      "kept": 52,
+      "stored": 52,
+      "keep_rate": 0.3514,
+      "content_fetches_skipped": 0
     },
     {
       "company": "Perplexity",
@@ -296,124 +316,104 @@
       "content_fetches_skipped": 0
     },
     {
-      "company": "Figma",
+      "company": "Pinterest",
       "ats": "greenhouse",
-      "board": "figma",
-      "listed": 147,
-      "kept": 37,
-      "stored": 37,
-      "keep_rate": 0.2517,
-      "content_fetches_skipped": 37
-    },
-    {
-      "company": "Lyft",
-      "ats": "greenhouse",
-      "board": "lyft",
-      "listed": 147,
-      "kept": 51,
-      "stored": 51,
-      "keep_rate": 0.3469,
-      "content_fetches_skipped": 51
+      "board": "pinterest",
+      "listed": 138,
+      "kept": 59,
+      "stored": 59,
+      "keep_rate": 0.4275,
+      "content_fetches_skipped": 56
     },
     {
       "company": "Plaid",
       "ats": "ashby",
       "board": "plaid",
-      "listed": 139,
-      "kept": 53,
-      "stored": 53,
-      "keep_rate": 0.3813,
+      "listed": 135,
+      "kept": 52,
+      "stored": 52,
+      "keep_rate": 0.3852,
       "content_fetches_skipped": 0
     },
     {
       "company": "Alan",
       "ats": "ashby",
       "board": "alan",
-      "listed": 135,
+      "listed": 132,
       "kept": 26,
       "stored": 26,
-      "keep_rate": 0.1926,
+      "keep_rate": 0.197,
       "content_fetches_skipped": 0
-    },
-    {
-      "company": "Pinterest",
-      "ats": "greenhouse",
-      "board": "pinterest",
-      "listed": 130,
-      "kept": 58,
-      "stored": 58,
-      "keep_rate": 0.4462,
-      "content_fetches_skipped": 58
-    },
-    {
-      "company": "Asana",
-      "ats": "greenhouse",
-      "board": "asana",
-      "listed": 118,
-      "kept": 38,
-      "stored": 38,
-      "keep_rate": 0.322,
-      "content_fetches_skipped": 38
     },
     {
       "company": "Cohere",
       "ats": "ashby",
       "board": "cohere",
-      "listed": 117,
-      "kept": 41,
-      "stored": 41,
-      "keep_rate": 0.3504,
+      "listed": 118,
+      "kept": 45,
+      "stored": 45,
+      "keep_rate": 0.3814,
       "content_fetches_skipped": 0
     },
     {
       "company": "Grafana Labs",
       "ats": "greenhouse",
       "board": "grafanalabs",
-      "listed": 116,
+      "listed": 118,
       "kept": 66,
       "stored": 66,
-      "keep_rate": 0.569,
+      "keep_rate": 0.5593,
       "content_fetches_skipped": 66
     },
     {
-      "company": "Twilio",
+      "company": "Asana",
       "ats": "greenhouse",
-      "board": "twilio",
-      "listed": 111,
-      "kept": 47,
-      "stored": 47,
-      "keep_rate": 0.4234,
-      "content_fetches_skipped": 46
-    },
-    {
-      "company": "Instacart",
-      "ats": "greenhouse",
-      "board": "instacart",
-      "listed": 109,
-      "kept": 36,
-      "stored": 36,
-      "keep_rate": 0.3303,
-      "content_fetches_skipped": 36
+      "board": "asana",
+      "listed": 117,
+      "kept": 38,
+      "stored": 38,
+      "keep_rate": 0.3248,
+      "content_fetches_skipped": 35
     },
     {
       "company": "LangChain",
       "ats": "ashby",
       "board": "langchain",
-      "listed": 105,
-      "kept": 40,
-      "stored": 40,
-      "keep_rate": 0.381,
+      "listed": 106,
+      "kept": 41,
+      "stored": 41,
+      "keep_rate": 0.3868,
       "content_fetches_skipped": 0
     },
     {
       "company": "Temporal",
       "ats": "ashby",
       "board": "temporal",
-      "listed": 102,
-      "kept": 53,
-      "stored": 53,
-      "keep_rate": 0.5196,
+      "listed": 104,
+      "kept": 55,
+      "stored": 55,
+      "keep_rate": 0.5288,
       "content_fetches_skipped": 0
+    },
+    {
+      "company": "Instacart",
+      "ats": "greenhouse",
+      "board": "instacart",
+      "listed": 103,
+      "kept": 38,
+      "stored": 38,
+      "keep_rate": 0.3689,
+      "content_fetches_skipped": 33
+    },
+    {
+      "company": "Twilio",
+      "ats": "greenhouse",
+      "board": "twilio",
+      "listed": 103,
+      "kept": 44,
+      "stored": 44,
+      "keep_rate": 0.4272,
+      "content_fetches_skipped": 28
     },
     {
       "company": "Mercor",
@@ -429,120 +429,120 @@
       "company": "Nu Bank",
       "ats": "ashby",
       "board": "nubank",
-      "listed": 98,
-      "kept": 51,
-      "stored": 51,
-      "keep_rate": 0.5204,
+      "listed": 95,
+      "kept": 50,
+      "stored": 50,
+      "keep_rate": 0.5263,
       "content_fetches_skipped": 0
-    },
-    {
-      "company": "Dropbox",
-      "ats": "greenhouse",
-      "board": "dropbox",
-      "listed": 89,
-      "kept": 42,
-      "stored": 42,
-      "keep_rate": 0.4719,
-      "content_fetches_skipped": 42
-    },
-    {
-      "company": "Gusto",
-      "ats": "greenhouse",
-      "board": "gusto",
-      "listed": 84,
-      "kept": 34,
-      "stored": 34,
-      "keep_rate": 0.4048,
-      "content_fetches_skipped": 34
     },
     {
       "company": "ElevenLabs",
       "ats": "ashby",
       "board": "elevenlabs",
-      "listed": 83,
-      "kept": 27,
-      "stored": 27,
-      "keep_rate": 0.3253,
+      "listed": 89,
+      "kept": 29,
+      "stored": 29,
+      "keep_rate": 0.3258,
       "content_fetches_skipped": 0
+    },
+    {
+      "company": "Gusto",
+      "ats": "greenhouse",
+      "board": "gusto",
+      "listed": 85,
+      "kept": 32,
+      "stored": 32,
+      "keep_rate": 0.3765,
+      "content_fetches_skipped": 31
+    },
+    {
+      "company": "Dropbox",
+      "ats": "greenhouse",
+      "board": "dropbox",
+      "listed": 80,
+      "kept": 40,
+      "stored": 40,
+      "keep_rate": 0.5,
+      "content_fetches_skipped": 38
     },
     {
       "company": "Chime",
       "ats": "greenhouse",
       "board": "chime",
-      "listed": 75,
+      "listed": 76,
       "kept": 29,
       "stored": 29,
-      "keep_rate": 0.3867,
-      "content_fetches_skipped": 29
-    },
-    {
-      "company": "Upstart",
-      "ats": "greenhouse",
-      "board": "upstart",
-      "listed": 72,
-      "kept": 37,
-      "stored": 37,
-      "keep_rate": 0.5139,
-      "content_fetches_skipped": 37
+      "keep_rate": 0.3816,
+      "content_fetches_skipped": 27
     },
     {
       "company": "Alpaca",
       "ats": "greenhouse",
       "board": "alpaca",
-      "listed": 68,
+      "listed": 74,
+      "kept": 38,
+      "stored": 38,
+      "keep_rate": 0.5135,
+      "content_fetches_skipped": 33
+    },
+    {
+      "company": "Upstart",
+      "ats": "greenhouse",
+      "board": "upstart",
+      "listed": 67,
       "kept": 34,
       "stored": 34,
-      "keep_rate": 0.5,
+      "keep_rate": 0.5075,
       "content_fetches_skipped": 34
     },
     {
       "company": "Mercury",
       "ats": "greenhouse",
       "board": "mercury",
-      "listed": 65,
-      "kept": 21,
-      "stored": 21,
-      "keep_rate": 0.3231,
+      "listed": 64,
+      "kept": 23,
+      "stored": 23,
+      "keep_rate": 0.3594,
+      "content_fetches_skipped": 21
+    },
+    {
+      "company": "SoFi",
+      "ats": "greenhouse",
+      "board": "sofi",
+      "listed": 62,
+      "kept": 23,
+      "stored": 23,
+      "keep_rate": 0.371,
       "content_fetches_skipped": 21
     },
     {
       "company": "Duolingo",
       "ats": "greenhouse",
       "board": "duolingo",
-      "listed": 62,
+      "listed": 61,
       "kept": 19,
       "stored": 19,
-      "keep_rate": 0.3065,
+      "keep_rate": 0.3115,
       "content_fetches_skipped": 17
-    },
-    {
-      "company": "SoFi",
-      "ats": "greenhouse",
-      "board": "sofi",
-      "listed": 60,
-      "kept": 21,
-      "stored": 21,
-      "keep_rate": 0.35,
-      "content_fetches_skipped": 21
     },
     {
       "company": "Cohere Health",
       "ats": "greenhouse",
       "board": "coherehealth",
-      "listed": 57,
-      "kept": 28,
-      "stored": 28,
-      "keep_rate": 0.4912,
-      "content_fetches_skipped": 28
+      "listed": 60,
+      "kept": 30,
+      "stored": 30,
+      "keep_rate": 0.5,
+      "content_fetches_skipped": 25
     },
     {
       "company": "Benchling",
       "ats": "ashby",
       "board": "benchling",
-      "listed": 55,
+      "listed": 56,
       "kept": 14,
       "stored": 14,
-      "keep_rate": 0.2545,
+      "keep_rate": 0.25,
       "content_fetches_skipped": 0
     },
     {
@@ -569,10 +569,10 @@
       "company": "Vanta",
       "ats": "ashby",
       "board": "vanta",
-      "listed": 49,
+      "listed": 48,
       "kept": 13,
       "stored": 13,
-      "keep_rate": 0.2653,
+      "keep_rate": 0.2708,
       "content_fetches_skipped": 0
     },
     {
@@ -583,27 +583,7 @@
       "kept": 16,
       "stored": 16,
       "keep_rate": 0.3404,
-      "content_fetches_skipped": 16
-    },
-    {
-      "company": "Hex",
-      "ats": "ashby",
-      "board": "hex",
-      "listed": 45,
-      "kept": 18,
-      "stored": 18,
-      "keep_rate": 0.4,
-      "content_fetches_skipped": 0
-    },
-    {
-      "company": "Coursera",
-      "ats": "greenhouse",
-      "board": "coursera",
-      "listed": 45,
-      "kept": 8,
-      "stored": 8,
-      "keep_rate": 0.1778,
-      "content_fetches_skipped": 8
+      "content_fetches_skipped": 12
     },
     {
       "company": "Watershed",
@@ -614,6 +594,26 @@
       "stored": 17,
       "keep_rate": 0.3864,
       "content_fetches_skipped": 0
+    },
+    {
+      "company": "Hex",
+      "ats": "ashby",
+      "board": "hex",
+      "listed": 43,
+      "kept": 17,
+      "stored": 17,
+      "keep_rate": 0.3953,
+      "content_fetches_skipped": 0
+    },
+    {
+      "company": "Coursera",
+      "ats": "greenhouse",
+      "board": "coursera",
+      "listed": 40,
+      "kept": 6,
+      "stored": 6,
+      "keep_rate": 0.15,
+      "content_fetches_skipped": 6
     },
     {
       "company": "Sentry",
@@ -639,61 +639,61 @@
       "company": "Replit",
       "ats": "ashby",
       "board": "replit",
-      "listed": 36,
+      "listed": 34,
       "kept": 22,
       "stored": 22,
-      "keep_rate": 0.6111,
+      "keep_rate": 0.6471,
       "content_fetches_skipped": 0
     },
     {
       "company": "Dataiku",
       "ats": "greenhouse",
       "board": "dataiku",
-      "listed": 31,
-      "kept": 8,
-      "stored": 8,
-      "keep_rate": 0.2581,
+      "listed": 33,
+      "kept": 9,
+      "stored": 9,
+      "keep_rate": 0.2727,
       "content_fetches_skipped": 8
     },
     {
       "company": "Linear",
       "ats": "ashby",
       "board": "linear",
-      "listed": 30,
+      "listed": 31,
       "kept": 9,
       "stored": 9,
-      "keep_rate": 0.3,
+      "keep_rate": 0.2903,
       "content_fetches_skipped": 0
     },
     {
       "company": "Polymarket",
       "ats": "ashby",
       "board": "polymarket",
-      "listed": 28,
+      "listed": 27,
       "kept": 9,
       "stored": 9,
-      "keep_rate": 0.3214,
+      "keep_rate": 0.3333,
       "content_fetches_skipped": 0
     },
     {
       "company": "Discord",
       "ats": "greenhouse",
       "board": "discord",
-      "listed": 28,
+      "listed": 27,
       "kept": 11,
       "stored": 11,
-      "keep_rate": 0.3929,
-      "content_fetches_skipped": 11
+      "keep_rate": 0.4074,
+      "content_fetches_skipped": 10
     },
     {
       "company": "N26",
       "ats": "greenhouse",
       "board": "n26",
-      "listed": 27,
-      "kept": 7,
-      "stored": 7,
-      "keep_rate": 0.2593,
-      "content_fetches_skipped": 7
+      "listed": 24,
+      "kept": 4,
+      "stored": 4,
+      "keep_rate": 0.1667,
+      "content_fetches_skipped": 3
     },
     {
       "company": "Algolia",
@@ -704,16 +704,6 @@
       "stored": 8,
       "keep_rate": 0.3333,
       "content_fetches_skipped": 8
-    },
-    {
-      "company": "Island",
-      "ats": "greenhouse",
-      "board": "island",
-      "listed": 21,
-      "kept": 4,
-      "stored": 4,
-      "keep_rate": 0.1905,
-      "content_fetches_skipped": 4
     },
     {
       "company": "Astronomer",
@@ -736,13 +726,23 @@
       "content_fetches_skipped": 5
     },
     {
+      "company": "Island",
+      "ats": "greenhouse",
+      "board": "island",
+      "listed": 20,
+      "kept": 4,
+      "stored": 4,
+      "keep_rate": 0.2,
+      "content_fetches_skipped": 1
+    },
+    {
       "company": "Synthesia",
       "ats": "ashby",
       "board": "synthesia",
-      "listed": 19,
+      "listed": 18,
       "kept": 6,
       "stored": 6,
-      "keep_rate": 0.3158,
+      "keep_rate": 0.3333,
       "content_fetches_skipped": 0
     },
     {
@@ -776,16 +776,6 @@
       "content_fetches_skipped": 7
     },
     {
-      "company": "Midjourney",
-      "ats": "ashby",
-      "board": "midjourney",
-      "listed": 12,
-      "kept": 7,
-      "stored": 7,
-      "keep_rate": 0.5833,
-      "content_fetches_skipped": 0
-    },
-    {
       "company": "Posthog",
       "ats": "ashby",
       "board": "posthog",
@@ -806,14 +796,24 @@
       "content_fetches_skipped": 0
     },
     {
-      "company": "Blend",
-      "ats": "greenhouse",
-      "board": "blend",
+      "company": "Midjourney",
+      "ats": "ashby",
+      "board": "midjourney",
       "listed": 10,
-      "kept": 4,
-      "stored": 4,
-      "keep_rate": 0.4,
-      "content_fetches_skipped": 4
+      "kept": 6,
+      "stored": 6,
+      "keep_rate": 0.6,
+      "content_fetches_skipped": 0
+    },
+    {
+      "company": "Atlan",
+      "ats": "ashby",
+      "board": "atlan",
+      "listed": 10,
+      "kept": 3,
+      "stored": 3,
+      "keep_rate": 0.3,
+      "content_fetches_skipped": 0
     },
     {
       "company": "Pinecone",
@@ -826,14 +826,14 @@
       "content_fetches_skipped": 0
     },
     {
-      "company": "Atlan",
-      "ats": "ashby",
-      "board": "atlan",
+      "company": "Blend",
+      "ats": "greenhouse",
+      "board": "blend",
       "listed": 9,
-      "kept": 3,
-      "stored": 3,
-      "keep_rate": 0.3333,
-      "content_fetches_skipped": 0
+      "kept": 4,
+      "stored": 4,
+      "keep_rate": 0.4444,
+      "content_fetches_skipped": 4
     },
     {
       "company": "Cockroach Labs",
@@ -846,16 +846,6 @@
       "content_fetches_skipped": 1
     },
     {
-      "company": "Deepl",
-      "ats": "ashby",
-      "board": "deepl",
-      "listed": 7,
-      "kept": 4,
-      "stored": 4,
-      "keep_rate": 0.5714,
-      "content_fetches_skipped": 0
-    },
-    {
       "company": "MotherDuck",
       "ats": "ashby",
       "board": "motherduck",
@@ -866,14 +856,14 @@
       "content_fetches_skipped": 0
     },
     {
-      "company": "Khan Academy",
-      "ats": "greenhouse",
-      "board": "khanacademy",
+      "company": "Deepl",
+      "ats": "ashby",
+      "board": "deepl",
       "listed": 6,
       "kept": 3,
       "stored": 3,
       "keep_rate": 0.5,
-      "content_fetches_skipped": 3
+      "content_fetches_skipped": 0
     },
     {
       "company": "Drata",
@@ -894,6 +884,26 @@
       "stored": 3,
       "keep_rate": 0.6,
       "content_fetches_skipped": 3
+    },
+    {
+      "company": "Khan Academy",
+      "ats": "greenhouse",
+      "board": "khanacademy",
+      "listed": 5,
+      "kept": 2,
+      "stored": 2,
+      "keep_rate": 0.4,
+      "content_fetches_skipped": 2
+    },
+    {
+      "company": "Circle",
+      "ats": "ashby",
+      "board": "circle",
+      "listed": 4,
+      "kept": 1,
+      "stored": 1,
+      "keep_rate": 0.25,
+      "content_fetches_skipped": 0
     },
     {
       "company": "Prefect",
@@ -926,26 +936,6 @@
       "content_fetches_skipped": 0
     },
     {
-      "company": "Weaviate",
-      "ats": "ashby",
-      "board": "weaviate",
-      "listed": 2,
-      "kept": 0,
-      "stored": 0,
-      "keep_rate": 0.0,
-      "content_fetches_skipped": 0
-    },
-    {
-      "company": "Circle",
-      "ats": "ashby",
-      "board": "circle",
-      "listed": 2,
-      "kept": 1,
-      "stored": 1,
-      "keep_rate": 0.5,
-      "content_fetches_skipped": 0
-    },
-    {
       "company": "Remote",
       "ats": "greenhouse",
       "board": "remote",
@@ -966,6 +956,16 @@
       "content_fetches_skipped": 0
     },
     {
+      "company": "Weaviate",
+      "ats": "ashby",
+      "board": "weaviate",
+      "listed": 1,
+      "kept": 0,
+      "stored": 0,
+      "keep_rate": 0.0,
+      "content_fetches_skipped": 0
+    },
+    {
       "company": "Spotify",
       "ats": "lever",
       "board": "spotify",
@@ -980,5 +980,7 @@
     "Abnormal Security (greenhouse:abnormalsecurity): 3+ consecutive failed runs",
     "Doctolib (greenhouse:doctolib): 3+ consecutive failed runs"
   ],
-  "drift_alerts": []
+  "drift_alerts": [
+    "company_id=44: schema changed 1e713104 -> 137b4237"
+  ]
 }
